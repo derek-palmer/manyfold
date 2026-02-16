@@ -674,9 +674,9 @@ __metadata:
   linkType: hard
 
 "@hotwired/turbo@npm:^8.0.13":
-  version: 8.0.13
-  resolution: "@hotwired/turbo@npm:8.0.13"
-  checksum: 599382b3f840980d5dc360108cd0f9d70b4d3686fd3e1cf0e5816a5162e0d38d0447fd384d0fe0ff6ffd147db1e0ba0f79ccd71aa9378f2801d3870f562f0015
+  version: 8.0.23
+  resolution: "@hotwired/turbo@npm:8.0.23"
+  checksum: b33bbfbba1319cb0c91d634113720f1fb45877015dcd5a9d1f5c7a8bcbcea041c654999ac4c6f84ef91d3c28aa7c4649648713e04cb6d359a2666076b710fd19
   languageName: node
   linkType: hard
 
@@ -4128,9 +4128,9 @@ __metadata:
   linkType: hard
 
 "lodash@npm:*, lodash@npm:^4.17.21":
-  version: 4.17.21
-  resolution: "lodash@npm:4.17.21"
-  checksum: eb835a2e51d381e561e508ce932ea50a8e5a68f4ebdd771ea240d3048244a8d13658acbd502cd4829768c56f2e16bdd4340b9ea141297d472517b83868e677f7
+  version: 4.17.23
+  resolution: "lodash@npm:4.17.23"
+  checksum: 7daad39758a72872e94651630fbb54ba76868f904211089721a64516ce865506a759d9ad3d8ff22a2a49a50a09db5d27c36f22762d21766e47e3ba918d6d7bab
   languageName: node
   linkType: hard
 
